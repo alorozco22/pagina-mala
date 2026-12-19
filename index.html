@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro de asistentes</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+    label { display: block; margin-top: .8rem; }
+    input, textarea { width: 100%; padding: .5rem; box-sizing: border-box; }
+    button { margin-top: 1rem; padding: .6rem 1.2rem; }
+    li { margin: .5rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Registro de asistentes</h1>
+  <p id="saludo"></p>
+  <form id="formulario">
+    <label>Nombre <input id="nombre" required></label>
+    <label>Correo <input id="correo" type="email" required></label>
+    <label>Comentario <textarea id="comentario" rows="3"></textarea></label>
+    <button type="submit">Registrarme</button>
+  </form>
+  <h2>Asistentes registrados</h2>
+  <ul id="lista"></ul>
+  <script src="app.js"></script>
+</body>
+</html>
